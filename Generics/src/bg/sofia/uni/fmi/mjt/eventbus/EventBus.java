@@ -22,7 +22,7 @@ public interface EventBus {
     <T extends Event<?>> void subscribe(Class<T> eventType, Subscriber<? super T> subscriber);
 
     /**
-     * Unsubscribes the given subsrcriber from the given event type.
+     * Unsubscribes the given subscriber from the given event type.
      *
      * @param eventType  the type of event to unsubscribe from
      * @param subscriber the subscriber to unsubscribe
